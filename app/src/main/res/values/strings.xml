@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EjerPracticos</string>
+    <string-array name="temp_options">
+        <item>Celsius a Fahrenheit</item>
+        <item>Fahrenheit a Celsius</item>
+    </string-array>
+</resources>
